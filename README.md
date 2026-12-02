@@ -40,6 +40,7 @@
 | [1463-cherry-pickup-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1463-cherry-pickup-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1626-best-team-with-no-conflicts](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1626-best-team-with-no-conflicts) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -117,6 +118,7 @@
 | [1463-cherry-pickup-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1463-cherry-pickup-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1626-best-team-with-no-conflicts](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1626-best-team-with-no-conflicts) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Depth-First Search
@@ -248,6 +250,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1626-best-team-with-no-conflicts](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1626-best-team-with-no-conflicts) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Union-Find
@@ -362,4 +365,5 @@
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [1626-best-team-with-no-conflicts](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1626-best-team-with-no-conflicts) |
 <!---LeetCode Topics End-->
