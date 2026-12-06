@@ -26,6 +26,7 @@
 | [0542-01-matrix](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0695-max-area-of-island) |
+| [0739-daily-temperatures](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0740-delete-and-earn) |
 | [0741-cherry-pickup](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0741-cherry-pickup) |
 | [0931-minimum-falling-path-sum](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0931-minimum-falling-path-sum) |
@@ -228,6 +229,7 @@
 | [0032-longest-valid-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0032-longest-valid-parentheses) |
 | [0402-remove-k-digits](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
@@ -353,6 +355,7 @@
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0402-remove-k-digits) |
+| [0739-daily-temperatures](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0739-daily-temperatures) |
 ## Two Pointers
 |  |
 | ------- |
