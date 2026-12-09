@@ -14,6 +14,7 @@
 | [0174-dungeon-game](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0213-house-robber-ii) |
+| [0217-contains-duplicate](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0219-contains-duplicate-ii) |
 | [0312-burst-balloons](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0312-burst-balloons) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -192,6 +193,7 @@
 | [0049-group-anagrams](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0146-lru-cache) |
+| [0217-contains-duplicate](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0219-contains-duplicate-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -253,6 +255,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0217-contains-duplicate) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1262-greatest-sum-divisible-by-three) |
