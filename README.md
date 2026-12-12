@@ -54,6 +54,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -188,6 +189,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -266,6 +268,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Union-Find
 |  |
 | ------- |
@@ -289,6 +292,7 @@
 | [1262-greatest-sum-divisible-by-three](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1262-greatest-sum-divisible-by-three) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Knapsack Problem
 |  |
 | ------- |
