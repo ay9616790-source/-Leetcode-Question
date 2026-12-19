@@ -43,6 +43,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1626-best-team-with-no-conflicts](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1626-best-team-with-no-conflicts) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2295-replace-elements-in-an-array) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -223,6 +224,7 @@
 | [1092-shortest-common-supersequence](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1092-shortest-common-supersequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -372,6 +374,7 @@
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0633-sum-of-square-numbers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Prefix Sum
 |  |
