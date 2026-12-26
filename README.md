@@ -56,6 +56,7 @@
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -205,6 +206,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3842-toggle-light-bulbs](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -271,6 +273,7 @@
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
@@ -386,6 +389,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3842-toggle-light-bulbs) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
