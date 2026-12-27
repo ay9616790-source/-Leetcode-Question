@@ -200,6 +200,7 @@
 | [0146-lru-cache](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0219-contains-duplicate-ii) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0740-delete-and-earn](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0740-delete-and-earn) |
@@ -215,6 +216,7 @@
 | [0032-longest-valid-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0049-group-anagrams) |
 | [0241-different-ways-to-add-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0241-different-ways-to-add-parentheses) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0402-remove-k-digits](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0402-remove-k-digits) |
 | [0474-ones-and-zeroes](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0474-ones-and-zeroes) |
 | [0520-detect-capital](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0520-detect-capital) |
@@ -365,6 +367,7 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0219-contains-duplicate-ii) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0413-arithmetic-slices](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0413-arithmetic-slices) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -399,4 +402,8 @@
 |  |
 | ------- |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 <!---LeetCode Topics End-->
