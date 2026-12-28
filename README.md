@@ -44,6 +44,7 @@
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1626-best-team-with-no-conflicts](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1626-best-team-with-no-conflicts) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2295-replace-elements-in-an-array) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -249,6 +250,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -376,6 +378,7 @@
 | ------- |
 | [0402-remove-k-digits](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/2104-sum-of-subarray-ranges) |
 ## Two Pointers
 |  |
 | ------- |
