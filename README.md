@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0049-group-anagrams) |
@@ -382,6 +383,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0031-next-permutation) |
 | [0633-sum-of-square-numbers](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0633-sum-of-square-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
