@@ -325,6 +325,7 @@
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0096-unique-binary-search-trees) |
+| [0278-first-bad-version](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0633-sum-of-square-numbers) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Binary Tree
@@ -411,4 +412,8 @@
 |  |
 | ------- |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ay9616790-source/-Leetcode-Question/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
